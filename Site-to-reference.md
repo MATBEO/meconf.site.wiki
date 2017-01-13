@@ -1,4 +1,4 @@
-*[PARIS DESCARTES](http://www.biomedicale.parisdescartes.fr/Les-seminaires-a-venir.html?lang=fr)
+*[PARIS DESCARTES](http://www.biomedicale.parisdescartes.fr/Les-seminaires-a-venir.html?lang=fr);
 *[CICB](http://www.biomedicale.parisdescartes.fr/cicb-paris/spip.php?article156&lang=fr)
 *[INC](https://inc.parisdescartes.fr/category/events/seminars/)
 *[FMSH](http://www.fmsh.fr/fr/agenda#path=/fr/agenda/field_date_start/%5B2014-01-01T00%3A00%3A00Z+TO+2014-02-01T00%3A00%3A00Z%5D)
